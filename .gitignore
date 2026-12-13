@@ -1,0 +1,23 @@
+# Secrets and local environment
+.env
+.env.*
+!.env.example
+
+# Company data / backups
+*.sqlite3
+*.sqlite3-*
+*.db
+*.bak
+*.backup
+backups/
+backend/data/uploads/
+backend/data/*.zip
+
+# Python
+.venv/
+__pycache__/
+*.py[cod]
+
+# IDE
+.vscode/
+.idea/
